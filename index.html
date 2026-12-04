@@ -97,11 +97,11 @@ ol,ul{padding-left:20px;margin:8px 0}li{margin:7px 0}
 <div id="toast" class="hide" role="status"></div>
 
 <script>
-const CUR="$",DEFAULT_PW="rootlab1607",ADMIN_CODE="ROOT-ADMIN",ADMIN_PW="rootadmin1607";
+const CUR="₹",DEFAULT_PW="rootlab1607",ADMIN_CODE="PRIADMINS",ADMIN_PW="OurRoot1607";
 /* Referral codes we hand out. Add one line per affiliate. */
-const AFFILIATES={"ROOT-AMY01":{name:"Amy Carter"},"ROOT-RAVI02":{name:"Ravi Menon"}};
+const AFFILIATES={"DIYA-RL-110":{name:"Diya Karmakar"},"DHWANI-RL-111":{name:"Dhwani Akash Shah"}};
 /* Commission tiers, based on total sold. */
-const DEF_TIERS=[{n:"Sprout",min:0,r:10},{n:"Sapling",min:500,r:12},{n:"Mature tree",min:2000,r:15}];
+const DEF_TIERS=[{n:"Sprout",min:0,r:0},{n:"Seeds",min:0,r:0},{n:"Mature tree",min:0,r:0}];
 const $=id=>document.getElementById(id),mem={};
 const S={get(k){try{const v=localStorage.getItem(k);return v===null?(mem[k]??null):v}catch(e){return mem[k]??null}},
  set(k,v){mem[k]=v;try{localStorage.setItem(k,v);return true}catch(e){return false}},
